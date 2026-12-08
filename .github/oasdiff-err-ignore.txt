@@ -1,0 +1,2 @@
+GET /courthouses/{court_id} the endpoint no longer allows anonymous access and now only accepts `bearerAuth`
+GET /courthouses/{court_id}/courtrooms/{court_room_id} the endpoint no longer allows anonymous access and now only accepts `bearerAuth`

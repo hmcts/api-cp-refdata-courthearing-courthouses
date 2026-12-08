@@ -24,6 +24,9 @@ info:
     name: MIT
     url: 'https://opensource.org/licenses/MIT'
 
+security:
+  - bearerAuth: [ ]
+
 tags:
   - name: Court Room
     description: Operations related to court room
@@ -136,6 +139,12 @@ paths:
           description: Your JWT token failed validation
 
 components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+
   schemas:
     CourtRoom:
       type: object
